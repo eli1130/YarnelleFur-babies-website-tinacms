@@ -27,25 +27,7 @@
       "name": "Laura",
       "gender": "Girl",
       "price": "$1,000",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Colliedoodles(Laura 4).JPG",
-          "alt": "Colliedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Colliedoodles(Laura 3).JPG",
-          "alt": "Colliedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Coliiedoodles(Laura).JPG",
-          "alt": "Colliedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Colliedoodles(Laura 2).JPG",
-          "alt": "Colliedoodles in Indiana"
-        }
-      ]
+      "status": "Sold"
     },
     {
       "name": "Lola ",
