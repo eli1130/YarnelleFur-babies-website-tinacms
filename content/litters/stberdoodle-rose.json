@@ -1,0 +1,135 @@
+{
+  "active": true,
+  "featured": true,
+  "sortOrder": 4,
+  "title": "5",
+  "slug": "stberdoodle-rose",
+  "breeder": "John & Kathy Yarnelle",
+  "generation": "F1B",
+  "priceRange": "$2,200-$2,600",
+  "litterTitle": "Rose x bamboo",
+  "dateOfBirth": "November 9, 2026",
+  "takeHomeDate": "January 4, 2027",
+  "estimatedSize": "75+ lbs",
+  "grooming": "Roughly every 3-4 months",
+  "temperament": "friendly, watchful, calm, gentle, sweet, love to cuddle, incredibly friendly with other dogs, cats, and kiddos",
+  "deposit": "$600",
+  "contact": "Eli · (260) 445-4378)",
+  "damName": "Rose ",
+  "damDesc": "Standard F1 Saint Berdoodle (95lbs)",
+  "damPhoto": "https://media.yarnellefur-babies.com/Rose mama pic.jpeg",
+  "sireName": "Bamboo",
+  "sireDesc": "AKC Standard Sable Parti Poodle (62lbs)",
+  "sirePhoto": "https://media.yarnellefur-babies.com/image_0074.jpg",
+  "puppies": [
+    {
+      "name": "Raven (no collar)",
+      "gender": "Girl",
+      "price": "$2,600",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Raven).JPG",
+          "alt": "St.berdoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Reid (orange collar)",
+      "gender": "Boy",
+      "price": "$2,400",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Reid).JPG",
+          "alt": "St.berdoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Remi (cream collar)",
+      "gender": "Girl",
+      "price": "$2,400",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Remi).JPG",
+          "alt": "St.berdoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Riley (yellow collar)",
+      "gender": "Girl",
+      "price": "$2,200",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Riley).JPG",
+          "alt": "St.berdoodles in indiana"
+        }
+      ]
+    },
+    {
+      "name": "Rory (blue collar)",
+      "gender": "Boy",
+      "price": "$2,600",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Rory).JPG",
+          "alt": "St.berdoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Roxy (pink collar)",
+      "gender": "Girl",
+      "price": "$2,200",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Roxy).JPG",
+          "alt": "St.berdoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Ruby",
+      "gender": "Girl",
+      "price": "$2,600",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Ruby).JPG",
+          "alt": "St.berdoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Ryan (green collar)",
+      "gender": "Boy",
+      "price": "$2,200",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Ryan).JPG",
+          "alt": "St.berdoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Ryder (black collar)",
+      "gender": "Boy",
+      "price": "$2,400",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Ryder).JPG",
+          "alt": "St.berdoodles in Indiana"
+        }
+      ]
+    }
+  ],
+  "showCarousel": true
+}
