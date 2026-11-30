@@ -1,0 +1,76 @@
+{
+  "active": true,
+  "sortOrder": 8,
+  "title": "Mini F1b Goldendoodles- Stella",
+  "slug": "minigoldendoodles-stella",
+  "breeder": "Luke & Eli Yarnelle",
+  "generation": "F1B",
+  "priceRange": "$2,400-$2,600",
+  "litterTitle": "Stella x Bob",
+  "dateOfBirth": "November 4, 2026",
+  "takeHomeDate": "December 30, 2026",
+  "estimatedSize": "20-30 lbs",
+  "grooming": "Roughly every 4 months",
+  "temperament": "Sweet-natured, intelligent, and full of joyful energy, these Mini F1B Goldendoodles love being right by their people's side.",
+  "deposit": "$600",
+  "contact": "Eli · (260) 445-4378)",
+  "damName": "Stella",
+  "damDesc": "Medium F1 Goldendoodle (38lbs)",
+  "damPhoto": "https://media.yarnellefur-babies.com/Stella mama pic.jpg",
+  "sireName": "Bobby",
+  "sireDesc": "Toy Poodle (9lbs)",
+  "cardDesc": "Stella and Bob have welcomed an adorable litter of Mini F1B Goldendoodles with gentle, people-oriented temperaments. Full of joyful energy and sweet cuddles, they can't wait to become your next loyal best friend",
+  "cardPhoto": "https://media.yarnellefur-babies.com/Mini%20Goldendoodles%20(Seth).JPG",
+  "sirePhoto": "https://media.yarnellefur-babies.com/IMG_1428.JPEG",
+  "puppies": [
+    {
+      "name": "Samantha",
+      "gender": "Girl",
+      "price": "$2,600",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Mini Goldendoodles (Samantha).JPG",
+          "alt": "Goldendoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Sam",
+      "gender": "Boy",
+      "price": "$2,400",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Mini Goldendoodles (Sam).JPG",
+          "alt": "Goldendoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Saul",
+      "gender": "Boy",
+      "price": "$2,600",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Mini Goldendoodles (Saul).JPG",
+          "alt": "Goldendoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Seth",
+      "gender": "Boy",
+      "price": "$2,600",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Mini Goldendoodles (Seth).JPG",
+          "alt": "Goldendoodles in Indiana"
+        }
+      ]
+    }
+  ],
+  "showCarousel": true
+}
