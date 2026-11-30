@@ -1,11 +1,11 @@
 {
-  "active": false,
+  "active": true,
   "sortOrder": 12,
   "title": "Standard F1b Aussiedoodles",
   "slug": "aussiedoodle-dahlia",
   "breeder": "Dakoda & Brooke Labenz",
   "generation": "F1B",
-  "priceRange": "$600-$800",
+  "priceRange": "$600",
   "litterTitle": "Dahlia x Aspen",
   "dateOfBirth": "September 9, 2026",
   "takeHomeDate": "November 4, 2026",
@@ -20,7 +20,21 @@
   "sireName": "Aspen",
   "sireDesc": "AKC Standard Poodle (60lbs)",
   "cardDesc": "Meet Dahlia and Aspen's Standard F1b Aussidoodle litter—smart, energetic, and endlessly affectionate pups with non-shedding, hypoallergenic coats. Inheriting the sharp intelligence of the Australian Shepherd and the eager-to-please nature of the Poodle, these babies will thrive in active homes full of play, learning, and cozy family downtime.",
-  "cardPhoto": "",
+  "cardPhoto": "https://media.yarnellefur-babies.com/St.berdoodles%20(Danica%202).PNG",
   "sirePhoto": "https://media.yarnellefur-babies.com/aspen%20pic.jpeg",
+  "puppies": [
+    {
+      "name": "Danica",
+      "gender": "Girl",
+      "price": "$600",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles%20(Danica%202).PNG",
+          "alt": "Aussiedoodles in Indiana"
+        }
+      ]
+    }
+  ],
   "showCarousel": true
 }
