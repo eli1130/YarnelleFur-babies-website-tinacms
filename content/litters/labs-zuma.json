@@ -57,16 +57,7 @@
       "name": "Zale",
       "gender": "Boy",
       "price": "$1,200",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Labradors (Zale 2).JPG"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Labradors (Zale).JPG",
-          "alt": "labrador retrievers in Indiana"
-        }
-      ]
+      "status": "Sold"
     },
     {
       "name": "Zorah",
