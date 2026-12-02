@@ -41,24 +41,6 @@
       ]
     },
     {
-      "name": "Emmnuel",
-      "gender": "Boy",
-      "price": "$2,200",
-      "status": "Reserved"
-    },
-    {
-      "name": "Emma",
-      "gender": "Girl",
-      "price": "$2,200",
-      "status": "Reserved"
-    },
-    {
-      "name": "Everett",
-      "gender": "Boy",
-      "price": "$2,200",
-      "status": "Reserved"
-    },
-    {
       "name": "Ember",
       "gender": "Girl",
       "price": "$2,000",
@@ -78,35 +60,43 @@
       "name": "Elon",
       "gender": "Boy",
       "price": "$2,000",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Mini St.berdoodles (Elon 2).JPG",
-          "alt": "St.berdoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Mini St.berdoodles (Elon).JPG",
-          "alt": "St.berdoodles in Indiana"
-        }
-      ]
+      "status": "Reserved"
+    },
+    {
+      "name": "Emmnuel",
+      "gender": "Boy",
+      "price": "$2,200",
+      "status": "Sold"
+    },
+    {
+      "name": "Emma",
+      "gender": "Girl",
+      "price": "$2,200",
+      "status": "Sold"
+    },
+    {
+      "name": "Everett",
+      "gender": "Boy",
+      "price": "$2,200",
+      "status": "Sold"
     },
     {
       "name": "Eleanor",
       "gender": "Girl",
       "price": "$2,400",
-      "status": "Reserved"
+      "status": "Sold"
     },
     {
       "name": "Edie",
       "gender": "Girl",
       "price": "$2,200",
-      "status": "Reserved"
+      "status": "Sold"
     },
     {
       "name": "Esther",
       "gender": "Girl",
       "price": "$2,200",
-      "status": "Reserved"
+      "status": "Sold"
     }
   ],
   "showCarousel": true
