@@ -24,50 +24,14 @@
   "sirePhoto": "https://media.yarnellefur-babies.com/IMG_0264.JPG",
   "puppies": [
     {
-      "name": "Zorah",
+      "name": "Zealand",
       "gender": "Boy",
       "price": "$1,200",
       "status": "Available",
       "photos": [
         {
-          "src": "https://media.yarnellefur-babies.com/Labradors (Zorah).JPG",
-          "alt": "Labrador retrievers in Indiana"
-        }
-      ]
-    },
-    {
-      "name": "Zion",
-      "gender": "Boy",
-      "price": "$1,200",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Labradors (Zion).JPG",
-          "alt": "Labrador retrievers"
-        }
-      ]
-    },
-    {
-      "name": "Zeno",
-      "gender": "Boy",
-      "price": "$1,200",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Labradors (Zeno).JPG",
-          "alt": "Labrador retrievers in Indiana"
-        }
-      ]
-    },
-    {
-      "name": "Zed",
-      "gender": "Boy",
-      "price": "$1,200",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Labradors (Zed).JPG",
-          "alt": "Labrador retrievers in Indiana"
+          "src": "https://media.yarnellefur-babies.com/Labradors (Zealand).JPG",
+          "alt": "labrador retrievers in Indiana"
         }
       ]
     },
@@ -79,18 +43,6 @@
       "photos": [
         {
           "src": "https://media.yarnellefur-babies.com/Labradors (Zebulon).JPG",
-          "alt": "labrador retrievers in Indiana"
-        }
-      ]
-    },
-    {
-      "name": "Zealand",
-      "gender": "Boy",
-      "price": "$1,200",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Labradors (Zealand).JPG",
           "alt": "labrador retrievers in Indiana"
         }
       ]
@@ -108,16 +60,34 @@
       ]
     },
     {
+      "name": "Zorah",
+      "gender": "Boy",
+      "price": "$1,200",
+      "status": "Sold"
+    },
+    {
+      "name": "Zion",
+      "gender": "Boy",
+      "price": "$1,200",
+      "status": "Sold"
+    },
+    {
+      "name": "Zeno",
+      "gender": "Boy",
+      "price": "$1,200",
+      "status": "Sold"
+    },
+    {
+      "name": "Zed",
+      "gender": "Boy",
+      "price": "$1,200",
+      "status": "Sold"
+    },
+    {
       "name": "Zak",
       "gender": "Boy",
       "price": "$1,200",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Labradors (Zak).JPG",
-          "alt": "labrador retrievers in Indiana"
-        }
-      ]
+      "status": "Sold"
     }
   ],
   "showCarousel": true
