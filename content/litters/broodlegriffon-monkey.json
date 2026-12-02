@@ -5,7 +5,7 @@
   "slug": "broodlegriffon-monkey",
   "breeder": "John & Kathy Yarnelle",
   "generation": "F1",
-  "priceRange": "$800 - $1,000",
+  "priceRange": "$600 - $800",
   "litterTitle": "Monkey x Ash",
   "dateOfBirth": "May 4, 2026",
   "takeHomeDate": "June 29, 2026",
@@ -20,7 +20,7 @@
   "sireName": "Ash",
   "sireDesc": "Cream Toy Poodle (9lbs)",
   "cardDesc": "Meet our adorable F1 Broodle Griffons, proudly raised right here on the farm! This special litter matches Monkey, our affectionate Brussels Griffon, with Ash, our intelligent Toy Poodle. These unique puppies combine the sweet, expressive personality of the Griffon with the smart, low-shedding coat of the Poodle. Well-socialized and raised with care, they are the perfect loyal, compact companions for any loving home.",
-  "cardPhoto": "https://media.yarnellefur-babies.com/Broodle%20Griffon%20(Mitch%204).JPG",
+  "cardPhoto": "https://media.yarnellefur-babies.com/Broodle%20Griffon%20(Mitch%205).JPG",
   "sirePhoto": "https://media.yarnellefur-babies.com/Ash.jpg",
   "puppies": [
     {
@@ -32,9 +32,13 @@
     {
       "name": "Mitch",
       "gender": "Boy",
-      "price": "$1,000",
+      "price": "$800",
       "status": "Available",
       "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Broodle Griffon (Mitch 5).JPG",
+          "alt": "Broodle Griffons in Indiana"
+        },
         {
           "src": "https://media.yarnellefur-babies.com/Broodle Griffon (Mitch 4).JPG",
           "alt": "Broodle Griffons in Indiana"
@@ -56,9 +60,13 @@
     {
       "name": "Mike",
       "gender": "Boy",
-      "price": "$800",
+      "price": "$600",
       "status": "Available",
       "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Broodle Griffon (Mike 5).JPG",
+          "alt": "Broodle Griffons in Indiana"
+        },
         {
           "src": "https://media.yarnellefur-babies.com/Broodle Griffon (Mike 4).JPG",
           "alt": "Broodle Griffons in Indiana"
