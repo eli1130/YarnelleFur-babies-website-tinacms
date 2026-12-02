@@ -24,26 +24,6 @@
   "sirePhoto": "https://media.yarnellefur-babies.com/image_0067.jpg",
   "puppies": [
     {
-      "name": "Pedro",
-      "gender": "Boy",
-      "price": "$2,200",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/F2 Bernedoodles (Pedro 3).JPG",
-          "alt": "Bernedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/F2 Bernedoodles (Pedro 2).JPG",
-          "alt": "Bernedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/F2 Bernedoodles (Pedro).JPG",
-          "alt": "Bernedoodles in Indiana"
-        }
-      ]
-    },
-    {
       "name": "Paxton",
       "gender": "Boy",
       "price": "$2,200",
@@ -122,6 +102,12 @@
           "alt": "Bernedoodles in Indiana"
         }
       ]
+    },
+    {
+      "name": "Pedro",
+      "gender": "Boy",
+      "price": "$2,200",
+      "status": "Reserved"
     }
   ],
   "showCarousel": true
