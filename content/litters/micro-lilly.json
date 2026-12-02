@@ -5,10 +5,10 @@
   "slug": "micro-lilly",
   "breeder": "John & Kathy Yarnelle",
   "generation": "F1B",
-  "priceRange": "$1,700",
-  "litterTitle": "Lilly x Torque",
-  "dateOfBirth": "March 17, 2026",
-  "takeHomeDate": "May 12, 2026 - May 26, 2026",
+  "priceRange": "$2,400-$3,500",
+  "litterTitle": "Lilly x Hickory",
+  "dateOfBirth": "",
+  "takeHomeDate": "",
   "estimatedSize": "15–20 lbs",
   "grooming": "Roughly every 3-4 months",
   "temperament": "Very intelligent, energetic, playful, sweet, and love to cuddle",
@@ -17,54 +17,59 @@
   "damName": "Lilly",
   "damDesc": "Mini F1 Bernedoodle (23lbs)",
   "damPhoto": "https://media.yarnellefur-babies.com/1713815163.605901-96E14EA9-9AEA-4A3A-AEAB-29C71A177820.PNG",
-  "sireName": "Torque",
+  "sireName": "Hickory",
   "sireDesc": "Toy poodle (9 lbs)",
-  "cardDesc": "Micro Mini Bernedoodles - Sweet and energetic cuddle buddies. Lilly x Torque",
+  "cardDesc": "Micro Mini Bernedoodles - Sweet and energetic cuddle buddies. Lilly x Hickory",
   "cardPhoto": "",
-  "sirePhoto": "https://media.yarnellefur-babies.com/typorama.PNG",
+  "sirePhoto": "https://media.yarnellefur-babies.com/Hickoy%20pic.jpeg",
   "puppies": [
     {
-      "name": "Lena",
-      "gender": "Girl",
-      "price": "$1,700",
-      "status": "Sold",
+      "name": "Lane (blue collar)",
+      "gender": "Boy",
+      "price": "$2,400",
+      "status": "Available",
       "photos": [
         {
-          "src": "https://media.yarnellefur-babies.com/IMG_6854.JPG",
+          "src": "https://media.yarnellefur-babies.com/Micro Bernedoodles (Lane).JPG",
           "alt": "Bernedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/IMG_6140.JPG",
-          "alt": "Micro mini bernedoodle in indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/IMG_5724.JPG"
         }
       ]
     },
     {
-      "name": "Leonardo",
+      "name": "Levi (green collar)",
       "gender": "Boy",
-      "price": "$1,700",
-      "status": "Sold"
+      "price": "$2,400",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Micro Bernedoodles (Levi).JPG",
+          "alt": "Bernedoodles in Indiana"
+        }
+      ]
     },
     {
-      "name": "Luna",
-      "gender": "Girl",
-      "price": "$3,750",
-      "status": "Sold"
+      "name": "Logan",
+      "gender": "Boy",
+      "price": "$3,500",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Micro Bernedoodles (Logan).JPG",
+          "alt": "Bernedoodles in Indiana"
+        }
+      ]
     },
     {
-      "name": "Laurel",
+      "name": "Lydia (purple collar)",
       "gender": "Girl",
-      "price": "$3,000",
-      "status": "Sold"
-    },
-    {
-      "name": "Lexi",
-      "gender": "Girl",
-      "price": "$2,500",
-      "status": "Sold"
+      "price": "$2,400",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Micro Bernedoodles (Lydia).JPG",
+          "alt": "Bernedoodles in Indiana"
+        }
+      ]
     }
   ],
   "showCarousel": true
