@@ -27,21 +27,7 @@
       "name": "Paxton",
       "gender": "Boy",
       "price": "$2,200",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/F2 Bernedoodles (Paxton 3).JPG",
-          "alt": "Bernedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/F2 Bernedoodles (Paxton 2).JPG",
-          "alt": "Bernedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/F2 Bernedoodles (Paxton).JPG",
-          "alt": "Bernedoodles in Indiana"
-        }
-      ]
+      "status": "Reserved"
     },
     {
       "name": "Paris",
