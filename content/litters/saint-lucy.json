@@ -75,17 +75,7 @@
       "name": "Liam",
       "gender": "Boy",
       "price": "$2,600",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Liam 2).JPG",
-          "alt": "St.berdoodles in indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Liam).JPG",
-          "alt": "St.berdoodles in Indiana"
-        }
-      ]
+      "status": "Reserved"
     },
     {
       "name": "Lilac ",
