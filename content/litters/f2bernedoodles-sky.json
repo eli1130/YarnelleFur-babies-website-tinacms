@@ -20,28 +20,14 @@
   "sireName": "Sycamore",
   "sireDesc": "Mini F1 Tricolored Bernedoodle (40lbs)",
   "cardDesc": "Meet our sweet litter of Mini F2 Bernedoodles out of Sky and Sycamore, expected to mature into a perfect 30–40 lb size! These well-loved, playful pups are ready to bring endless joy and affection to your home.",
-  "cardPhoto": "https://media.yarnellefur-babies.com/F2%20Bernedoodles%20(Sophia%203).JPG",
+  "cardPhoto": "https://media.yarnellefur-babies.com/F2%20Bernedoodles%20(Sutton%203).JPG",
   "sirePhoto": "https://media.yarnellefur-babies.com/image_0061.jpg",
   "puppies": [
     {
       "name": "Sophia ",
       "gender": "Girl",
       "price": "$1,800",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/F2 Bernedoodles (Sophia 3).JPG",
-          "alt": "Bernedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/F2 Bernedoodles (Sophia 2).JPG",
-          "alt": "Bernedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/F2 Bernedoodles (Sophia).JPG",
-          "alt": "Bernedoodles in Indiana"
-        }
-      ]
+      "status": "Sold"
     },
     {
       "name": "Slate ",
