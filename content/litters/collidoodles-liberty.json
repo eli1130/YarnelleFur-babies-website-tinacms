@@ -1,5 +1,5 @@
 {
-  "active": true,
+  "active": false,
   "sortOrder": 14,
   "title": "Standard F1 Colliedoodles",
   "slug": "collidoodles-liberty",
@@ -20,7 +20,7 @@
   "sireName": "Aspen",
   "sireDesc": "AKC Standard Chocolate Parti Poodle (60lbs)",
   "cardDesc": "Meet our playful Standard F1 Colliedoodle puppies— low-shedding, sweet-natured companions combining the intelligence of the Standard Poodle with the loyal, gentle heart of the Collie. Socialized right on our farm, these clever and devoted pups are eager to fit seamlessly into active families.",
-  "cardPhoto": "https://media.yarnellefur-babies.com/Colliedoodles(Lola%204).JPG",
+  "cardPhoto": "",
   "sirePhoto": "https://media.yarnellefur-babies.com/aspen pic.jpeg",
   "puppies": [
     {
@@ -33,25 +33,7 @@
       "name": "Lola ",
       "gender": "Girl",
       "price": "$1,000",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Colliedoodles(Lola 4).JPG",
-          "alt": "Colliedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Colliedoodles(Lola 3).JPG",
-          "alt": "Colliedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Coliiedoodles(Lola).JPG",
-          "alt": "Colliedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Colliedoodles(Lola 2).JPG",
-          "alt": "Colliedoodles in Indiana"
-        }
-      ]
+      "status": "Sold"
     },
     {
       "name": "Lincoln ",
