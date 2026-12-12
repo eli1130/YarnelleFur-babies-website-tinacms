@@ -20,7 +20,7 @@
   "sireName": "Bonsai ",
   "sireDesc": "AKC Standard Poodle (60 lbs)",
   "cardDesc": "Fall in love with our gorgeous new litter of Standard Poodle puppies, raised right in the heart of Indiana. These intelligent, family-raised pups come with Full AKC rights and are ready to bring a lifetime of love to your home.",
-  "cardPhoto": "https://media.yarnellefur-babies.com/AKC%20poodles%20(Fraser%203).JPG",
+  "cardPhoto": "https://media.yarnellefur-babies.com/AKC%20poodles%20(Fletcher%203).JPG",
   "sirePhoto": "https://media.yarnellefur-babies.com/image_0044.jpg",
   "puppies": [
     {
@@ -67,21 +67,7 @@
       "name": "Fraser (Green collar)",
       "gender": "Boy",
       "price": "$1,000",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/AKC poodles (Fraser 3).JPG",
-          "alt": "AKC standard poodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/AKC poodles (Fraser 2).JPG",
-          "alt": "AKC standard poodles"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/AKC poodles (Fraser).JPG",
-          "alt": "Akc standard poodles in Indiana "
-        }
-      ]
+      "status": "Sold"
     },
     {
       "name": "Finn (Blue collar)",
