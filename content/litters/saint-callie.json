@@ -27,17 +27,7 @@
       "name": "Cameron ",
       "gender": "Boy",
       "price": "$2,000",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Cameron 2).PNG",
-          "alt": "St.berdoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Cameron).PNG",
-          "alt": "St.berdoodles in Indiana"
-        }
-      ]
+      "status": "Sold"
     },
     {
       "name": "Cookie",
