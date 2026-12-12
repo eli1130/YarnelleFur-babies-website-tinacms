@@ -33,21 +33,7 @@
       "name": "Paris",
       "gender": "Girl",
       "price": "$2,200",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/F2 Bernedoodles (Paris 3).JPG",
-          "alt": "Bernedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/F2 Bernedoodles (Paris 2).JPG",
-          "alt": "Bernedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/F2 Bernedoodles (Paris).JPG",
-          "alt": "Bernedoodles in Indiana"
-        }
-      ]
+      "status": "Reserved"
     },
     {
       "name": "Pete",
