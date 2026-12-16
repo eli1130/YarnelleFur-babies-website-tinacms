@@ -1,5 +1,5 @@
 {
-  "active": true,
+  "active": false,
   "sortOrder": 6,
   "title": "Mini F1b Goldendoodles",
   "slug": "minigoldendoodles-zoey",
@@ -20,20 +20,14 @@
   "sireName": "Cedar",
   "sireDesc": "Mini Poodle (17 lbs)",
   "cardDesc": "Zoey and Cedar's red mini F1b Goldendoodles bring together the ultimate low-to-no shedding coat, bright intelligence, and a sweet, people-loving personality. These gorgeous red pups are eager to please, gentle with families, and ready to fill your home with playful affection.",
-  "cardPhoto": "https://media.yarnellefur-babies.com/Mini%20Goldendoodles%20(Zelda).PNG",
+  "cardPhoto": "",
   "sirePhoto": "https://media.yarnellefur-babies.com/image_0111.jpg",
   "puppies": [
     {
       "name": "Zelda",
       "gender": "Girl",
       "price": "$2,200",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Mini Goldendoodles (Zelda).PNG",
-          "alt": "Goldendoodles in Indiana"
-        }
-      ]
+      "status": "Reserved"
     },
     {
       "name": "Zander",
