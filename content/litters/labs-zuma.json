@@ -20,24 +20,9 @@
   "sireName": "Hoosier",
   "sireDesc": "Standard Lab 70 lbs",
   "cardDesc": "Labradors - Labrador Retrievers are friendly, outgoing, and loyal dogs. Zuma x Hoosier litter.",
-  "cardPhoto": "https://media.yarnellefur-babies.com/Labradors%20(Zealand%202).JPG",
+  "cardPhoto": "https://media.yarnellefur-babies.com/Labradors%20(Zebulon%202).JPG",
   "sirePhoto": "https://media.yarnellefur-babies.com/IMG_0264.JPG",
   "puppies": [
-    {
-      "name": "Zealand",
-      "gender": "Boy",
-      "price": "$1,200",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Labradors (Zealand 2).JPG"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Labradors (Zealand).JPG",
-          "alt": "labrador retrievers in Indiana"
-        }
-      ]
-    },
     {
       "name": "Zebulon",
       "gender": "Boy",
@@ -52,6 +37,12 @@
           "alt": "labrador retrievers in Indiana"
         }
       ]
+    },
+    {
+      "name": "Zealand",
+      "gender": "Boy",
+      "price": "$1,200",
+      "status": "Sold"
     },
     {
       "name": "Zale",
