@@ -1,5 +1,5 @@
 {
-  "active": true,
+  "active": false,
   "sortOrder": 8,
   "title": "Broodle Griffons",
   "slug": "broodlegriffon-monkey",
@@ -33,57 +33,13 @@
       "name": "Mitch",
       "gender": "Boy",
       "price": "$800",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Broodle Griffon (Mitch 5).JPG",
-          "alt": "Broodle Griffons in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Broodle Griffon (Mitch 4).JPG",
-          "alt": "Broodle Griffons in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Broodle Griffon (Mitch 3).JPG",
-          "alt": "Broodle Griffons in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Broodle Griffon (Mitch 2).JPG",
-          "alt": "Broodle Griffons in indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Broodle Griffon Mitch.JPG",
-          "alt": "Broodle Griffons in Indiana"
-        }
-      ]
+      "status": "Sold"
     },
     {
       "name": "Mike",
       "gender": "Boy",
       "price": "$600",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Broodle Griffon (Mike 5).JPG",
-          "alt": "Broodle Griffons in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Broodle Griffon (Mike 4).JPG",
-          "alt": "Broodle Griffons in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Broodle Griffon (Mike 3).JPG",
-          "alt": "Broodle Griffons in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Broodle Griffon (Mike 2).JPG",
-          "alt": "Broodle Griffons in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Broodle Griffon Mike.JPG",
-          "alt": "Broodle Griffons in Indiana"
-        }
-      ]
+      "status": "Sold"
     },
     {
       "name": "Millie",
