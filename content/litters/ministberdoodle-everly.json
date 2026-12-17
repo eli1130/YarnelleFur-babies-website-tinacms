@@ -21,7 +21,7 @@
   "sireName": "Ash",
   "sireDesc": "Toy Cream Poodle (9lbs)",
   "cardDesc": "Our gorgeous mama, Everly (a Mini F1B St. Berdoodle), and handsome dad, Ash (a Toy Poodle), have welcomed a beautiful new litter of Mini F1BB St. Berdoodles! This special generation gives these sweet puppies an exceptionally low-to-non-shedding coat, making them the perfect allergy-friendly companions. Raised with endless love and daily socialization, these smart, compact, and affectionate sweethearts are ready to bring a lifetime of joy to your family.",
-  "cardPhoto": "https://media.yarnellefur-babies.com/Mini%20St.berdoodles%20(Ember%202).JPG",
+  "cardPhoto": "https://media.yarnellefur-babies.com/Mini%20St.berdoodles%20(Elijah%202).JPG",
   "sirePhoto": "https://media.yarnellefur-babies.com/Ash.jpg",
   "puppies": [
     {
@@ -44,23 +44,13 @@
       "name": "Ember",
       "gender": "Girl",
       "price": "$2,000",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Mini St.berdoodles (Ember 2).JPG",
-          "alt": "St.berdoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Mini St.berdoodles (Ember).JPG",
-          "alt": "St.berdoodles in Indiana"
-        }
-      ]
+      "status": "Sold"
     },
     {
       "name": "Elon",
       "gender": "Boy",
       "price": "$2,000",
-      "status": "Reserved"
+      "status": "Sold"
     },
     {
       "name": "Emmnuel",
