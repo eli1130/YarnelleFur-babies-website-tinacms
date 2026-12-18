@@ -20,7 +20,7 @@
   "sireName": "Pumpkin",
   "sireDesc": "AKC Standard Poodle 70 lbs",
   "cardDesc": "Standard F1B Saint Berdoodles — gentle giants, cuddly, calm, and great with families. Callie × Pumpkin litter.\n\n",
-  "cardPhoto": "https://media.yarnellefur-babies.com/St.berdoodles%20(Cookie%202).PNG",
+  "cardPhoto": "https://media.yarnellefur-babies.com/St.berdoodles(cookie%203).PNG",
   "sirePhoto": "https://media.yarnellefur-babies.com/image_0141.jpg",
   "puppies": [
     {
@@ -35,6 +35,10 @@
       "price": "$1,800",
       "status": "Available",
       "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles(cookie 3).PNG",
+          "alt": "St.berdoodles in Indiana"
+        },
         {
           "src": "https://media.yarnellefur-babies.com/St.berdoodles (Cookie 2).PNG",
           "alt": "St.berdoodles in Indiana"
@@ -51,6 +55,10 @@
       "price": "$1,800",
       "status": "Available",
       "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (cady 3).PNG",
+          "alt": "St.berdoodles in Indiana"
+        },
         {
           "src": "https://media.yarnellefur-babies.com/St.berdoodles (Cady 2).PNG",
           "alt": "St.berdoodles in Indiana"
