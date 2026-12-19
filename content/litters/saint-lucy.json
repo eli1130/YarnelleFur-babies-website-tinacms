@@ -28,17 +28,7 @@
       "name": "Laken",
       "gender": "Girl",
       "price": "$2,400",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Laken 2).JPG",
-          "alt": "st.berdoodles in indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Laken).JPG",
-          "alt": "St.berdoodles in Indiana"
-        }
-      ]
+      "status": "Sold"
     },
     {
       "name": "Lamar",
