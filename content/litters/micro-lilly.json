@@ -21,7 +21,7 @@
   "sireName": "Hickory",
   "sireDesc": "Toy poodle (9 lbs)",
   "cardDesc": "Micro Mini Bernedoodles - Sweet and energetic cuddle buddies. Lilly x Hickory",
-  "cardPhoto": "https://media.yarnellefur-babies.com/Micro%20Bernedoodles%20(Logan).JPG",
+  "cardPhoto": "https://media.yarnellefur-babies.com/Micro%20Bernedoodles%20(Lane).JPG",
   "sirePhoto": "https://media.yarnellefur-babies.com/Hickoy%20pic.jpeg",
   "puppies": [
     {
@@ -52,13 +52,7 @@
       "name": "Logan",
       "gender": "Boy",
       "price": "$3,500",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Micro Bernedoodles (Logan).JPG",
-          "alt": "Bernedoodles in Indiana"
-        }
-      ]
+      "status": "Reserved"
     },
     {
       "name": "Lydia (purple collar)",
