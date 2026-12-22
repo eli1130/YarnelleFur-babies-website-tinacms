@@ -5,7 +5,7 @@
   "slug": "cavapoo-cakey",
   "breeder": "Dakoda & Brooke Labenz",
   "generation": "F1B",
-  "priceRange": "$2,300-$2,500",
+  "priceRange": "$2,000-$2,200",
   "litterTitle": "Cakey x Torque",
   "dateOfBirth": "October 6, 2026",
   "takeHomeDate": "December 21, 2026",
@@ -20,16 +20,17 @@
   "sireName": "Torque",
   "sireDesc": "Toy poodle",
   "cardDesc": "Out of Cakey, our gentle F1 Cavapoo, and Torque, our clever Toy Poodle, this sweet litter of F1B Cavapoo puppies blends affectionate, people-loving warmth with eager-to-please intelligence and low-shedding coats. Raised with daily care and socialization, these adaptable little companions are ready to bring endless joy, cuddles, and playful energy into their new homes.",
-  "cardPhoto": "",
+  "cardPhoto": "https://media.yarnellefur-babies.com/Cavapoo%20(charlotte%202)%20.PNG",
   "sirePhoto": "https://media.yarnellefur-babies.com/typorama.PNG",
   "puppies": [
     {
       "name": "Charlotte",
       "gender": "Girl",
-      "price": "$2,300",
+      "price": "$2,000",
       "status": "Available",
       "photos": [
         {
+          "src": "https://media.yarnellefur-babies.com/Cavapoo%20(charlotte%202)%20.PNG",
           "alt": "Cavapoos in Indiana"
         },
         {
@@ -40,9 +41,13 @@
     {
       "name": "Camille",
       "gender": "Girl",
-      "price": "$2,500",
+      "price": "$2,200",
       "status": "Available",
       "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Cavapoo (camille 2) .PNG",
+          "alt": "Cavapoos in Indiana"
+        },
         {
           "src": "https://media.yarnellefur-babies.com/F1b cavapoo (Camille).PNG"
         }
