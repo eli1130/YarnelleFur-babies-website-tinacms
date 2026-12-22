@@ -1,5 +1,5 @@
 {
-  "active": true,
+  "active": false,
   "sortOrder": 10,
   "title": "Mini F2 bernedoodles (Penny)",
   "slug": "bernedoodles-penny",
@@ -20,7 +20,7 @@
   "sireName": "Sycamore",
   "sireDesc": "Mini F1 Tricolored Bernedoodle (40lbs)",
   "cardDesc": "Meet our sweet F2 Bernedoodle puppies, lovingly raised by Mom, Penny, and Dad, Sycamore! These gentle, intelligent pups inherit the best of both worlds—combining loyal, calm Bernese warmth with a low-shedding, highly trainable Poodle coat.",
-  "cardPhoto": "https://media.yarnellefur-babies.com/F2%20Bernedoodles%20(Pete%203).JPG",
+  "cardPhoto": "",
   "sirePhoto": "https://media.yarnellefur-babies.com/image_0067.jpg",
   "puppies": [
     {
@@ -39,21 +39,7 @@
       "name": "Pete",
       "gender": "Boy",
       "price": "$2,200",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/F2 Bernedoodles (Pete 3).JPG",
-          "alt": "Bernedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/F2 Bernedoodles (Pete 2).JPG",
-          "alt": "Bernedoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/F2 Bernedoodles (Pete).JPG",
-          "alt": "Bernedoodles in Indiana"
-        }
-      ]
+      "status": "Sold"
     },
     {
       "name": "Paolo",
