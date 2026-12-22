@@ -1,5 +1,5 @@
 {
-  "active": true,
+  "active": false,
   "sortOrder": 6,
   "title": "Saint Berdoodles — Gracie",
   "slug": "saint-gracie",
@@ -39,25 +39,7 @@
       "name": "Gabby ",
       "gender": "Girl",
       "price": "$2,000",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/St.berdoodle(gabby 4).PNG",
-          "alt": ""
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/St.berdoodles(Gabby 3).PNG",
-          "alt": "St.berdoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Gabby 2).JPEG",
-          "alt": "St.berdoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Callies (Gabby).PNG",
-          "alt": "St.berdoodles in Indiana"
-        }
-      ]
+      "status": "Sold"
     },
     {
       "name": "Gavin",
