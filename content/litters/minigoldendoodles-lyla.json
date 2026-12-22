@@ -20,7 +20,7 @@
   "sireName": "Torque",
   "sireDesc": "Toy poodle (9 lbs)",
   "cardDesc": "Exceptionally smart and social, our Mini F1b Goldendoodles are the ultimate family companions. These sweet, low-shedding pups love to cuddle and are raised with care to be your perfect lifelong friend.",
-  "cardPhoto": "https://media.yarnellefur-babies.com/Mini%20Goldendoodles%20(Laura%203).JPG",
+  "cardPhoto": "https://media.yarnellefur-babies.com/Mini%20Goldendoodles%20(Lilly%203).JPG",
   "sirePhoto": "https://media.yarnellefur-babies.com/typorama.PNG",
   "puppies": [
     {
@@ -33,21 +33,7 @@
       "name": "Laura (yellow collar)",
       "gender": "Girl",
       "price": "$1,200",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Mini Goldendoodles (Laura 3).JPG",
-          "alt": "Goldendoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/mini goldendoodles (Laura) 2.JPG",
-          "alt": "Goldendoodles in Indiana"
-        },
-        {
-          "src": "https://media.yarnellefur-babies.com/Laura.JPG",
-          "alt": "Goldendoodles in Indiana"
-        }
-      ]
+      "status": "Sold"
     },
     {
       "name": "Lilly (pink collar)",
