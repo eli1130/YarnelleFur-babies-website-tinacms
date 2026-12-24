@@ -27,13 +27,7 @@
       "name": "Raven (no collar)",
       "gender": "Girl",
       "price": "$2,600",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Raven).JPG",
-          "alt": "St.berdoodles in Indiana"
-        }
-      ]
+      "status": "Reserved"
     },
     {
       "name": "Reid (orange collar)",
