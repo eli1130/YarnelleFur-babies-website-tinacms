@@ -6,7 +6,7 @@
   "slug": "micro-lilly",
   "breeder": "John & Kathy Yarnelle",
   "generation": "F1B",
-  "priceRange": "$2,400-$3,500",
+  "priceRange": "$2,400",
   "litterTitle": "Lilly x Hickory",
   "dateOfBirth": "November 7, 2026",
   "takeHomeDate": "January 2, 2027",
@@ -21,7 +21,7 @@
   "sireName": "Hickory",
   "sireDesc": "Toy poodle (9 lbs)",
   "cardDesc": "Micro Mini Bernedoodles - Sweet and energetic cuddle buddies. Lilly x Hickory",
-  "cardPhoto": "https://media.yarnellefur-babies.com/Micro%20Bernedoodles%20(Lane).JPG",
+  "cardPhoto": "https://media.yarnellefur-babies.com/Micro%20Bernedoodles%20(lane%202).JPG",
   "sirePhoto": "https://media.yarnellefur-babies.com/Hickoy%20pic.jpeg",
   "puppies": [
     {
@@ -30,6 +30,10 @@
       "price": "$2,400",
       "status": "Available",
       "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Micro Bernedoodles (lane 2).JPG",
+          "alt": "Bernedoodles in Indiana"
+        },
         {
           "src": "https://media.yarnellefur-babies.com/Micro Bernedoodles (Lane).JPG",
           "alt": "Bernedoodles in Indiana"
@@ -43,16 +47,14 @@
       "status": "Available",
       "photos": [
         {
+          "src": "https://media.yarnellefur-babies.com/Micro bernedoodles (Levi 2).JPG",
+          "alt": "Bernedoodles in Indiana"
+        },
+        {
           "src": "https://media.yarnellefur-babies.com/Micro Bernedoodles (Levi).JPG",
           "alt": "Bernedoodles in Indiana"
         }
       ]
-    },
-    {
-      "name": "Logan",
-      "gender": "Boy",
-      "price": "$3,500",
-      "status": "Reserved"
     },
     {
       "name": "Lydia (purple collar)",
@@ -61,10 +63,20 @@
       "status": "Available",
       "photos": [
         {
+          "src": "https://media.yarnellefur-babies.com/Micro Bernedoodles (Lydia 2).JPG",
+          "alt": "Bernedoodles in Indiana"
+        },
+        {
           "src": "https://media.yarnellefur-babies.com/Micro Bernedoodles (Lydia).JPG",
           "alt": "Bernedoodles in Indiana"
         }
       ]
+    },
+    {
+      "name": "Logan",
+      "gender": "Boy",
+      "price": "$3,500",
+      "status": "Sold"
     }
   ],
   "showCarousel": true
