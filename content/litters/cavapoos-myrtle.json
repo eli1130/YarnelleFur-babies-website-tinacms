@@ -1,18 +1,18 @@
 {
-  "active": false,
+  "active": true,
   "sortOrder": 3,
   "title": "F1 Cavapoos",
   "slug": "cavapoos-myrtle",
   "breeder": "John & Kathy Yarnelle",
   "generation": "F1",
-  "priceRange": "$1,400-$1,600",
+  "priceRange": "$2,400",
   "litterTitle": "Myrtle x Ash",
-  "dateOfBirth": "April 23,2026",
-  "takeHomeDate": "June 18, 2026",
+  "dateOfBirth": "December 2, 2026",
+  "takeHomeDate": "January 27, 2027",
   "estimatedSize": "8-10 lbs",
   "grooming": "Roughly every 3-4 months",
   "temperament": "sweet, loving, intelligent, playful, and social",
-  "deposit": "$400",
+  "deposit": "$600",
   "contact": "Luke · (260) 213-1685",
   "damName": "Myrtle",
   "damDesc": "Tricolored Cavalier King Charles Spaniel (10lbs)",
@@ -20,32 +20,56 @@
   "sireName": "Ash",
   "sireDesc": "Cream Toy Poodle (9lbs)",
   "cardDesc": "Proud parents Myrtle and Ash have welcomed a beautiful new litter. Healthy, sweet-tempered, and raised right in our home—ready to steal your heart!",
-  "cardPhoto": "https://media.yarnellefur-babies.com/IMG_6717.JPG",
-  "sirePhoto": "https://media.yarnellefur-babies.com/Ash.jpg",
+  "cardPhoto": "https://media.yarnellefur-babies.com/Cavapoos%20(Mae).JPG",
+  "sirePhoto": "https://media.yarnellefur-babies.com/IMG_1428.JPEG",
   "puppies": [
     {
-      "name": "Mario",
-      "gender": "Boy",
-      "price": "$1,600",
-      "status": "Reserved"
-    },
-    {
-      "name": "Moriah",
+      "name": "Mae",
       "gender": "Girl",
-      "price": "$1,400",
-      "status": "Reserved"
+      "price": "$2,400",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Cavapoos (Mae).JPG",
+          "alt": "Cavapoos in Indiana"
+        }
+      ]
     },
     {
-      "name": "Martha ",
-      "gender": "Girl",
-      "price": "$1,600",
-      "status": "Reserved"
-    },
-    {
-      "name": "Maverick ",
+      "name": "Malik",
       "gender": "Boy",
-      "price": "$1,600",
-      "status": "Reserved"
+      "price": "$2,400",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Cavapoos (Malik).JPG",
+          "alt": "Cavapoos in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Margot",
+      "gender": "Girl",
+      "price": "$2,400",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Cavapoos (Margot).JPG",
+          "alt": "Cavapoos in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Miles",
+      "gender": "Boy",
+      "price": "$2,400",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Cavapoos (Miles).JPG",
+          "alt": "Cavapoos in Indiana"
+        }
+      ]
     }
   ],
   "showCarousel": true
