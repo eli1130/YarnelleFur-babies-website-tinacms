@@ -21,21 +21,19 @@
   "sireName": "Bonsai",
   "sireDesc": "AKC Blue Merle Standard Poodle · 60 lbs",
   "cardDesc": "Standard F1B Saint Berdoodles — gentle giants with sweet temperaments. Lucy × Bonsai litter.",
-  "cardPhoto": "https://media.yarnellefur-babies.com/St.berdoodles%20(Laken%202).JPG",
+  "cardPhoto": "https://media.yarnellefur-babies.com/St.berdoodles%20(Lamar%203).JPG",
   "sirePhoto": "https://media.yarnellefur-babies.com/image_0044.jpg",
   "puppies": [
-    {
-      "name": "Laken",
-      "gender": "Girl",
-      "price": "$2,400",
-      "status": "Sold"
-    },
     {
       "name": "Lamar",
       "gender": "Boy",
       "price": "$2,400",
       "status": "Available",
       "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Lamar 3).JPG",
+          "alt": "St.berdoodles in Indiana"
+        },
         {
           "src": "https://media.yarnellefur-babies.com/St.berdoodles (Lamar 2).JPG",
           "alt": "St.berdoodles in Indiana"
@@ -53,6 +51,10 @@
       "status": "Available",
       "photos": [
         {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Lilac 3).JPG",
+          "alt": "St.berdoodles in Indiana"
+        },
+        {
           "src": "https://media.yarnellefur-babies.com/St.berdoodles (Lilac 2).JPG",
           "alt": "St.berdoodles in Indiana"
         },
@@ -69,6 +71,10 @@
       "status": "Available",
       "photos": [
         {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (London 3).JPG",
+          "alt": "St.berdoodles in Indiana"
+        },
+        {
           "src": "https://media.yarnellefur-babies.com/St.berdoodles (London 2).JPG",
           "alt": "St.berdoodles in Indiana"
         },
@@ -82,19 +88,25 @@
       "name": "Liam",
       "gender": "Boy",
       "price": "$2,600",
-      "status": "Reserved"
+      "status": "Sold"
+    },
+    {
+      "name": "Laken",
+      "gender": "Girl",
+      "price": "$2,400",
+      "status": "Sold"
     },
     {
       "name": "Leo ",
       "gender": "Boy",
       "price": "$2,000",
-      "status": "Reserved"
+      "status": "Sold"
     },
     {
       "name": "Lance",
       "gender": "Boy",
       "price": "$2,000",
-      "status": "Reserved"
+      "status": "Sold"
     }
   ],
   "showCarousel": true,
