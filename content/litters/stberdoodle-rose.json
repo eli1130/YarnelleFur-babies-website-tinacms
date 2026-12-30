@@ -20,21 +20,20 @@
   "damPhoto": "https://media.yarnellefur-babies.com/Rose mama pic.jpeg",
   "sireName": "Bamboo",
   "sireDesc": "AKC Standard Sable Parti Poodle (62lbs)",
-  "cardPhoto": "https://media.yarnellefur-babies.com/St.berdoodles%20(Ruby).JPG",
+  "cardDesc": "These Standard F1b Saint Berdoodle puppies—from Rose and Bamboo—blend gentle-giant devotion with plush, typically lower-shedding coats and early home socialization. Each pup comes vet-checked and ready to bring steady loyalty and family-friendly charm to their forever home.",
+  "cardPhoto": "https://media.yarnellefur-babies.com/St.berdoodles%20(Ryder%202).JPG",
   "sirePhoto": "https://media.yarnellefur-babies.com/image_0074.jpg",
   "puppies": [
-    {
-      "name": "Raven (no collar)",
-      "gender": "Girl",
-      "price": "$2,600",
-      "status": "Reserved"
-    },
     {
       "name": "Reid (orange collar)",
       "gender": "Boy",
       "price": "$2,400",
       "status": "Available",
       "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Reid 2).JPG",
+          "alt": "St.berdoodles in Indiana"
+        },
         {
           "src": "https://media.yarnellefur-babies.com/St.berdoodles (Reid).JPG",
           "alt": "St.berdoodles in Indiana"
@@ -48,6 +47,9 @@
       "status": "Available",
       "photos": [
         {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Remi 2).JPG"
+        },
+        {
           "src": "https://media.yarnellefur-babies.com/St.berdoodles (Remi).JPG",
           "alt": "St.berdoodles in Indiana"
         }
@@ -59,6 +61,10 @@
       "price": "$2,200",
       "status": "Available",
       "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Riley 2).JPG",
+          "alt": "St.berdoodles in Indiana"
+        },
         {
           "src": "https://media.yarnellefur-babies.com/St.berdoodles (Riley).JPG",
           "alt": "St.berdoodles in indiana"
@@ -72,6 +78,10 @@
       "status": "Available",
       "photos": [
         {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Rory 2).JPG",
+          "alt": "St.berdoodles in indiana"
+        },
+        {
           "src": "https://media.yarnellefur-babies.com/St.berdoodles (Rory).JPG",
           "alt": "St.berdoodles in Indiana"
         }
@@ -83,6 +93,10 @@
       "price": "$2,200",
       "status": "Available",
       "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Roxy 2).JPG",
+          "alt": "St.berdoodles in Indiana"
+        },
         {
           "src": "https://media.yarnellefur-babies.com/St.berdoodles (Roxy).JPG",
           "alt": "St.berdoodles in Indiana"
@@ -96,6 +110,10 @@
       "status": "Available",
       "photos": [
         {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Ruby 2).JPG",
+          "alt": "St.berdoodles in Indiana"
+        },
+        {
           "src": "https://media.yarnellefur-babies.com/St.berdoodles (Ruby).JPG",
           "alt": "St.berdoodles in Indiana"
         }
@@ -107,6 +125,10 @@
       "price": "$2,200",
       "status": "Available",
       "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Ryan 2).JPG",
+          "alt": "St.berdoodles in Indiana"
+        },
         {
           "src": "https://media.yarnellefur-babies.com/St.berdoodles (Ryan).JPG",
           "alt": "St.berdoodles in Indiana"
@@ -120,10 +142,20 @@
       "status": "Available",
       "photos": [
         {
+          "src": "https://media.yarnellefur-babies.com/St.berdoodles (Ryder 2).JPG",
+          "alt": "St.berdoodles in Indiana"
+        },
+        {
           "src": "https://media.yarnellefur-babies.com/St.berdoodles (Ryder).JPG",
           "alt": "St.berdoodles in Indiana"
         }
       ]
+    },
+    {
+      "name": "Raven (no collar)",
+      "gender": "Girl",
+      "price": "$2,600",
+      "status": "Reserved"
     }
   ],
   "showCarousel": true
