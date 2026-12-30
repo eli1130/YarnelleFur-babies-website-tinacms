@@ -1,14 +1,14 @@
 {
-  "active": false,
+  "active": true,
   "sortOrder": 10,
   "title": "Standard F1B Goldendoodles",
   "slug": "goldendoodles-willow",
   "breeder": "Luke & Eli Yarnelle",
   "generation": "F1B",
-  "priceRange": "",
+  "priceRange": "$2,200",
   "litterTitle": "Willow x Bonsai",
-  "dateOfBirth": "March 27, 2026",
-  "takeHomeDate": "Ready Now!",
+  "dateOfBirth": "",
+  "takeHomeDate": "",
   "estimatedSize": "50-60 lbs",
   "grooming": "Roughly every 4-6 months",
   "temperament": "Standard F1B Goldendoodles are high-energy, intelligent, and incredibly social companions. Combining the gentle nature of the Golden Retriever with the advanced trainability of the Poodle, they are the ultimate family dog.",
@@ -17,10 +17,60 @@
   "damName": "Willow",
   "damDesc": "Standard F1 Goldedoodle (45lbs)",
   "damPhoto": "https://media.yarnellefur-babies.com/Willow pic.jpeg",
-  "sireName": "Bonsai",
+  "sireName": "Festus",
   "sireDesc": "AKC Standard Poodle (60lbs)",
-  "cardDesc": "Standard F1B Goldendoodles — highly intelligent and social family companions. The ultimate \"velcro dog\" that is eager to please. Willow x Bonsai litter",
-  "cardPhoto": "",
-  "sirePhoto": "https://media.yarnellefur-babies.com/image_0044.jpg",
+  "cardDesc": "Standard F1B Goldendoodles — highly intelligent and social family companions. The ultimate \"velcro dog\" that is eager to please. Willow x Festus litter",
+  "cardPhoto": "https://media.yarnellefur-babies.com/Goldendoodles%20(Winnie).JPG",
+  "sirePhoto": "https://media.yarnellefur-babies.com/Festus%20pic.jpeg",
+  "puppies": [
+    {
+      "name": "Winter",
+      "gender": "Girl",
+      "price": "$2,200",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Goldendoodles (Winter).JPG",
+          "alt": "Goldendoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Winnie",
+      "gender": "Girl",
+      "price": "$2,200",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Goldendoodles (Winnie).JPG",
+          "alt": "Goldendoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Wilson",
+      "gender": "Boy",
+      "price": "$2,200",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Goldendoodles (Wilson).JPG",
+          "alt": "Goldendoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Winston",
+      "gender": "Boy",
+      "price": "$2,200",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Goldendoodles (Winston).JPG",
+          "alt": "Goldendoodles in Indiana"
+        }
+      ]
+    }
+  ],
   "showCarousel": true
 }
