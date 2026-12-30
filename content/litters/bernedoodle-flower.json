@@ -1,25 +1,76 @@
 {
-  "active": false,
+  "active": true,
   "sortOrder": 2,
-  "title": "Mini F1B Bernedoodles",
+  "title": "Standard F1B Bernedoodles",
   "slug": "bernedoodle-flower",
   "breeder": "John & Kathy Yarnelle",
   "generation": "F1B",
-  "priceRange": "$1,000",
-  "litterTitle": "Flower × Sycamore",
-  "dateOfBirth": "November 18th, 2025",
-  "takeHomeDate": "Ready Now!",
-  "estimatedSize": "30-40 lbs",
+  "priceRange": "$2,750",
+  "litterTitle": "Flower × Spruce",
+  "dateOfBirth": "November 26, 2026 ",
+  "takeHomeDate": "January 21, 2027",
+  "estimatedSize": "80-100+ lbs",
   "grooming": "Every 6–8 weeks",
   "temperament": "Affectionate, low-shedding, gentle, great with families and children",
-  "deposit": "$400",
-  "contact": "Brooke · (260) 410-7925",
+  "deposit": "$600",
+  "contact": "Eli · (260) 445-4378",
   "damName": "Flower",
   "damDesc": "AKC Tri Standard Poodle 38lbs",
   "damPhoto": "https://media.yarnellefur-babies.com/image_0060.jpg",
-  "sireName": "Sycamore",
-  "sireDesc": "Mini F1 Bernedoodle 42lbs",
-  "cardDesc": "Mini F1B Bernedoodles — low-shedding, affectionate tricolor beauties. Flower × Sycamore litter.",
-  "cardPhoto": "https://media.yarnellefur-babies.com/image_0003.jpg",
-  "sirePhoto": "https://media.yarnellefur-babies.com/image_0061.jpg"
+  "sireName": "Spruce",
+  "sireDesc": "Bernese Moutain dog (100lbs)",
+  "cardDesc": "Standard F1B Bernedoodles — low-shedding, affectionate tricolor beauties. Flower × Spruce litter.",
+  "cardPhoto": "https://media.yarnellefur-babies.com/Bernedoodles%20(Fiona).PNG",
+  "sirePhoto": "https://media.yarnellefur-babies.com/0.jpg",
+  "puppies": [
+    {
+      "name": "Fiona",
+      "gender": "Girl",
+      "price": "$2,750",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Bernedoodles (Fiona).PNG",
+          "alt": "bernedoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Faith",
+      "gender": "Girl",
+      "price": "$2,750",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Bernedoodles (Faith).PNG",
+          "alt": "Bernedoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Frank",
+      "gender": "Boy",
+      "price": "$2,750",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Bernedoodles (Frank).PNG",
+          "alt": "Bernedoodles in Indiana"
+        }
+      ]
+    },
+    {
+      "name": "Freya",
+      "gender": "Girl",
+      "price": "$2,750",
+      "status": "Available",
+      "photos": [
+        {
+          "src": "https://media.yarnellefur-babies.com/Bernedoodles (Freya).PNG",
+          "alt": "Bernedoodles in Indiana"
+        }
+      ]
+    }
+  ],
+  "showCarousel": true
 }
