@@ -24,10 +24,8 @@ const BREED_FILTERS = [
   { label: 'All', slug: 'all', match: null },
   { label: 'Bernedoodle', slug: 'bernedoodle', match: ['bernedoodle'] },
   { label: 'Goldendoodle', slug: 'goldendoodle', match: ['goldendoodle'] },
-  { label: 'Aussiedoodle', slug: 'aussiedoodle', match: ['aussiedoodle'] },
-  { label: 'Colliedoodle', slug: 'colliedoodle', match: ['colliedoodle'] },
+  { label: 'Cavapoo', slug: 'cavapoo', match: ['cavapoo'] },
   { label: 'St.Berdoodle', slug: 'saint-berdoodle', match: ['saint berdoodle', 'st. berdoodle', 'st.berdoodle', 'st berdoodle'] },
-  { label: 'Broodle Griffon', slug: 'broodle-griffon', match: ['broodle griffon'] },
   { label: 'Standard Poodle', slug: 'standard-poodle', match: ['standard poodle'] },
   { label: 'Labrador', slug: 'labrador', match: ['labrador'] },
 ];
