@@ -20,21 +20,9 @@
   "sireName": "Spruce",
   "sireDesc": "Bernese Moutain dog (100lbs)",
   "cardDesc": "Standard F1B Bernedoodles — low-shedding, affectionate tricolor beauties. Flower × Spruce litter.",
-  "cardPhoto": "https://media.yarnellefur-babies.com/Bernedoodles%20(Fiona).PNG",
+  "cardPhoto": "https://media.yarnellefur-babies.com/Bernedoodles%20(Freya).PNG",
   "sirePhoto": "https://media.yarnellefur-babies.com/0.jpg",
   "puppies": [
-    {
-      "name": "Fiona",
-      "gender": "Girl",
-      "price": "$2,750",
-      "status": "Available",
-      "photos": [
-        {
-          "src": "https://media.yarnellefur-babies.com/Bernedoodles (Fiona).PNG",
-          "alt": "bernedoodles in Indiana"
-        }
-      ]
-    },
     {
       "name": "Faith",
       "gender": "Girl",
@@ -70,6 +58,12 @@
           "alt": "Bernedoodles in Indiana"
         }
       ]
+    },
+    {
+      "name": "Fiona",
+      "gender": "Girl",
+      "price": "$2,750",
+      "status": "Reserved"
     }
   ],
   "showCarousel": true
